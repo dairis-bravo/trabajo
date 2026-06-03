@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <!-- Configuración básica -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título de la página -->
+    <title>Agregar Herramienta</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!-- Enlace al CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Encabezado -->
+<header class="header">
+
+    <!-- Logo -->
+    <img src="scr/logo.png" class="logo-izq" alt="Logo">
+
+    <!-- Nombre de la sección -->
+    AGREGAR HERRAMIENTA
+
+    <!-- Botón para volver -->
+    <a href="herramientas.html" class="volver">← Volver</a>
+</header>
+
+<!-- Contenido principal -->
+<main>
+
+    <!-- Contenedor del formulario -->
+    <div class="formulario">
+        <!-- Título -->
+        <h2>Registrar Herramienta</h2>
+
+        <!-- Texto explicativo -->
+        <p class = "centrado">
+            Ingrese los datos de la herramienta.
+        </p>
+
+        <!-- Formulario -->
+        <form action="herramientas.html">
+
+            <!-- Nombre de la herramienta -->
+            <input type="text" placeholder="Nombre de herramienta" required>
+
+            <!-- Cantidad -->
+            <input type="number" placeholder="Cantidad" required>
+
+            <!-- Estado -->
+            <select>
+                <option>Disponible</option>
+                <option>No disponible</option>
+                <option>Mantenimiento</option>
+            </select>
+
+            <!-- Tarea asociada -->
+            <input type="text" placeholder="Tarea">
+
+            <!-- Responsable -->
+            <input type="text" placeholder="Responsable">
+
+            <!-- Botón guardar -->
+            <button type="submit">Guardar</button>
+
+        </form>
+
+    </div>
+
+</main>
+
+
+</body>
+</html>

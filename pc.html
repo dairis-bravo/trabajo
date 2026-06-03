@@ -1,0 +1,124 @@
+<!doctype html> 
+<html lang="es">
+
+<head>
+    <!-- Configuración básica de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <!-- Nombre que aparece en la pestaña -->
+    <title>Equipos</title>
+
+    <!-- Conexión con el archivo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado de la página -->
+    <header class="header">
+        
+        <!-- Logo del sistema -->
+        <img src="scr/logo.png" class="logo-izq">
+
+        <!-- Título de la sección -->
+        EQUIPOS
+
+        <!-- Botón para volver al menú -->
+        <a href="menu.html" class="volver">← Volver</a>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Contenedor donde va la tabla -->
+        <div class="contenedor-tabla pc">
+
+
+
+            <!-- Botón para agregar un nuevo equipo -->
+            <div class="acciones-superior">
+                <a href="agregar_pc.html" class="btn-agregar">+ Agregar Equipo</a>
+            </div>
+            
+            <!-- Tabla con los datos -->
+            <table>
+
+                <!-- Encabezados de la tabla -->
+                <thead>
+                    <tr class="centrado">
+                        <th>N_Lista</th>
+                        <th>Alumno</th>
+                        <th>Serial</th>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>Especificaciones</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <!-- Datos de ejemplo -->
+                <tbody>
+
+                    <!-- Fila 1 -->
+                    <tr class="centrado">
+                        <td>1</td>
+                        <td>Maximo</td>
+                        <td>F23W0</td>
+                        <td>HP</td>
+                        <td>ProOne440</td>
+                        <td>Intel Core i3-12100 / 8 GB RAM / 475 GB SSD</td>
+
+                        <!-- Botones/Bootstrap -->
+                        <td class="centrado btn-group" role="group">
+                            <button class="editar">✏️</button>  
+                            <button class="eliminar">🗑️</button>
+                        </td>
+                    </tr>
+
+                    <!-- Fila 2 -->
+                    <tr class="centrado">
+                        <td>2</td>
+                        <td>Diego</td>
+                        <td>HP67890</td>
+                        <td>Razer</td>
+                        <td>ProOne440</td>
+                        <td>Intel Core i3-12100 / 8 GB RAM / 475 GB SSD</td>
+                        
+                        <!-- Botones/Bootstrap -->
+                        <td class="centrado btn-group" role="group">
+                            <button class="editar">✏️</button>
+                            <button class="eliminar">🗑️</button>
+                        </td>
+                    </tr>
+
+                    <!-- Fila 3 -->
+                    <tr class="centrado">
+                        <td>3</td>
+                        <td>Martin</td>
+                        <td>LN54321</td>
+                        <td>Lenovo</td>
+                        <td> ProOne440</td>
+                        <td>Intel Core i3-12100 / 8 GB RAM / 475 GB SSD</td>
+                        
+                        <!-- Botones/Bootstrap -->
+                        <td class="centrado btn-group" role="group">
+                            <button class="editar">✏️</button>
+                            <button class="eliminar">🗑️</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+
+    </main>
+
+
+</body>
+</html>
